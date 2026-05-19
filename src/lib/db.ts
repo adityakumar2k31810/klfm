@@ -1,6 +1,6 @@
 // src/lib/db.ts
 import mongoose from "mongoose";
-
+export const runtime = "nodejs";
 // global cache (prevents multiple connections in dev)
 let cached = (global as any).mongoose || {
   conn: null,

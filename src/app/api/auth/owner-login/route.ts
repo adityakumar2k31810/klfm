@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { generateToken } from "@/lib/jwt";
 
+export const runtime = "nodejs";
+
 export async function POST(req: Request) {
   try {
     // 1. get data

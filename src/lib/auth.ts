@@ -1,5 +1,6 @@
 import jwt from "jsonwebtoken";
 import { cookies } from "next/headers";
+export const runtime = "edge";
 
 // define token structure
 interface AuthUser {
