@@ -1,6 +1,7 @@
 // src/app/api/transactions/route.ts
 import { connectDB } from "@/lib/db";
 import Transaction from "@/models/Transaction";
+import "@/models/Manager";
 import { requireAuth, requireManager } from "@/lib/auth";
 import { NextResponse } from "next/server";
 import { uploadOnCloudinary } from "@/lib/cloudinary";

@@ -15,9 +15,18 @@ export async function POST(req: Request) {
     }
 
     // 3. check credentials
+    const OWNER_NAME = process.env.OWNER_NAME;
+    const OWNER_PASSWORD = process.env.OWNER_PASSWORD;
+
+
+    console.log("---.env variables---")
+    console.log(OWNER_NAME, OWNER_PASSWORD)
+
+    console.log("---credentials---")
+    console.log(name, password)
     if (
-      name !== process.env.OWNER_NAME ||
-      password !== process.env.OWNER_PASSWORD
+      name !== OWNER_NAME ||
+      password !== OWNER_PASSWORD
     ) {
       return NextResponse.json(
         { success: false, message: "Invalid credentials" },
